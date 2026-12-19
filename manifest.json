@@ -1,10 +1,17 @@
 {
   "name": "Покупки",
   "short_name": "Покупки",
+  "start_url": "/",
+  "display": "standalone",
   "icons": [
     {
       "src": "https://swetadrach.github.io/-/10909311.png",
       "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://swetadrach.github.io/-/10909311.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
